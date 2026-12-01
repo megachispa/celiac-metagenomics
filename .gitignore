@@ -1,0 +1,44 @@
+# Sequencing data and intermediate files
+/fastq/
+/trimmed/
+/host_depleted/
+/bam/
+/sra/
+/tmp/
+
+# Databases and references
+/databases/
+/reference/
+
+# Logs and large QC outputs
+/logs/
+/quality_control/
+
+# Large bioinformatics files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.sra
+*.part
+
+# Credentials
+*.pem
+*.key
+.env
+.ssh/
+
+# Temporary files
+*.bak
+*.swp
+__pycache__/
+.DS_Store
+
+# Temporary download logs
+wget-log*
+
+# Duplicate script in the project root
+/02_download_fastq.sh
