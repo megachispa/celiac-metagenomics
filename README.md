@@ -23,19 +23,6 @@ The analysis focuses on differences between patients and healthy controls at bas
 
 ## Bioinformatics pipeline
 
-1. Select samples → 2. Download sequencing data → 3. QC the reads → 4. Preprocess the reads and remove human DNA → 5. Perform taxonomic profiling → 6. Compare microbial composition and diversity between groups
+1. Select samples → 2. Download sequencing data → 3. QC the reads → 4. Preprocess the reads and (if necessary) remove human DNA → 5. Perform taxonomic profiling → 6. Perform species-level abundance estimation → 7. Construct abundance matrix and perform taxonomic filtering → 8. Compare microbial composition and diversity between groups
 
-## Computational strategy
 
-Due to limited storage capacity on the shared computational server, the 30 samples are divided into six batches of five samples. All samples will be processed using the same bioinformatics tools, reference databases and parameters.
-
-## Repository structure
-
-- `scripts/` — bioinformatics scripts
-- `metadata/` — sample selection and batch information
-- `environment.yml` — Conda environment
-- `README.md` — project description and progress
-
-## Project status
-
-Work in progress.
